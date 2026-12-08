@@ -6,6 +6,28 @@
     <description>Sonotexta update feed</description>
     <language>en</language>
     <item>
+      <title>Version 4.1.0 beta 1</title>
+      <sparkle:version>114</sparkle:version>
+      <sparkle:shortVersionString>4.1.0-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[
+        <h2>Sonotexta 4.1.0 beta 1</h2>
+        <ul>
+          <li><strong>New: Nemotron Live</strong> — live dictation in about 40 languages (German, English, French, Bulgarian, Czech, …) with punctuation. It runs offline after a ~630 MB download, on Apple silicon Macs only. Pick it in Dictation settings.</li>
+          <li><strong>Faster, more reliable Parakeet downloads</strong> — thanks to FluidAudio 0.18. Parakeet v3 users: the first dictation after updating fetches one small file, so be online once. Rolling back to 4.0 re-downloads Parakeet.</li>
+          <li><strong>Qwen3-ASR removed</strong> — the experimental engine is gone. If you used it, Sonotexta switches you to Parakeet v3 and deletes the Qwen model to free about 4 GB.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:59:35 GMT</pubDate>
+      <enclosure
+        url="https://stanleyswiss.github.io/voiceflow-updates/Sonotexta-4.1.0-beta.1.dmg"
+        length="8530081"
+        type="application/octet-stream"
+        sparkle:edSignature="BPSGj6uXuATzN5PfzmVkJcGDqk6V6/DvTcek+AckCcdYUCf4Rc9seNR2OAp4E5OkpdFVT09oCXI3CmMNI3e+Bg=="
+      />
+    </item>
+    <item>
       <title>Version 4.0.0</title>
       <sparkle:version>113</sparkle:version>
       <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
